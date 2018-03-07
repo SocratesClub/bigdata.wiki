@@ -86,7 +86,7 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 - 泰坦尼克号数据的机器学习部分，要求尝试使用新的算法建立机器学习的模型。
 
 # 第二次作业
-- 运行 GitHub/cjc/code/03.python_intro.ipynb中的python代码，
+- 运行 https://github.com/computational-class/bigdata/code/03.python_intro.ipynb中的python代码，
     - 从%matplotlib inline开始执行代码
 
 
