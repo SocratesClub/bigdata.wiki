@@ -49,7 +49,7 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 * Correlation between different measures
 * Conclusion
 
-# 第八次作业
+# 第九次作业
 
 - 下载www数据
     - WWW Data download http://www3.nd.edu/~networks/resources.htm World-Wide-Web: [README] [DATA] Réka Albert, Hawoong Jeong and Albert-László Barabási: Diameter of the World Wide Web Nature 401, 130 (1999) [ PDF ]
@@ -60,30 +60,37 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 - 使用BA模型生成节点数为m取值为2，N取值分别为10、100、1000、10000时，绘制平均路径长度d与节点数量的关系
 
 
-# 第七次作业
+# 第八次作业
 - 1. 练习实现UserCF和ItemCF的python代码
 - 2. 使用graphlab对于音乐数据或电影数据构建推荐系统
 
 
 
-# 第六次作业
+# 第七次作业
 - 使用graphlab进行主题模型分析
 
-# 第五次作业
+# 第六次作业
 * 作业1：
 使用另外一种sklearn的分类器来对tweet_negative2进行情感分析
 * 作业2：
 使用https://github.com/victorneo/Twitter-Sentimental-Analysis 所提供的推特数据进行情感分析，可以使用其代码 https://github.com/victorneo/Twitter-Sentimental-Analysis/blob/master/classification.py
 
 
-# 第四次作业
+# 第五次作业
 
 政府工作报告文本挖掘，分词、词云、时间序列三个部分
 
 
-# 第三次作业
+# 第四次作业
+- 运行notebook
+    - 抓取政府工作报告
+    - 清洗tweets数据
 - 天涯论坛数据的统计分析部分
 - 泰坦尼克号数据的机器学习部分，要求尝试使用新的算法建立机器学习的模型。
+
+# 第三次作业
+- 根据04.PythonCrawler_beautifulsoup.ipynb中的相关代码抓取top250豆瓣电影的名称、URL、得分、评价数。
+- 将notebook download as html，压缩为zip文件提交到issue里。
 
 # 第二次作业
 - 运行 https://github.com/computational-class/bigdata/blob/gh-pages/code/03.python_intro.ipynb 中的python代码，
@@ -104,16 +111,11 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 
 - 将生成的.ipynb文件另存为html文件；
 - 将html文件压缩为zip作为附件上传到issue里。
-- 运行notebook
-    - 抓取政府工作报告
-    - 清洗tweets数据
 - 附件形式上传到issue里，提交方式：
     - 苹果用户download as html，压缩为zip文件提交
     - windows用户download as markdown，压缩为zip提交
 
-# 第二次作业
-- 根据04.PythonCrawler_beautifulsoup.ipynb中的相关代码抓取top250豆瓣电影的名称、URL、得分、评价数。
-- 将notebook download as html，压缩为zip文件提交到issue里。
+
 
 # 第一次作业
 - 下载安装anaconda python，选择python3.x 版本
