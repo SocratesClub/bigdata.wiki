@@ -107,10 +107,13 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 - 运行notebook
     - 抓取政府工作报告
     - 清洗tweets数据
-- 附件上传到issue里，提交方式：
+- 附件形式上传到issue里，提交方式：
     - 苹果用户download as html，压缩为zip文件提交
     - windows用户download as markdown，压缩为zip提交
 
+# 第二次作业
+- 根据04.PythonCrawler_beautifulsoup.ipynb中的相关代码抓取top250豆瓣电影的名称、URL、得分、评价数。
+- 将notebook download as html，压缩为zip文件提交到issue里。
 
 # 第一次作业
 - 下载安装anaconda python，选择python3.x 版本
