@@ -82,11 +82,11 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 
 
 # 第四次作业
-- 运行notebook
-    - 抓取政府工作报告
-    - 清洗tweets数据
-- 天涯论坛数据的统计分析部分
-- 泰坦尼克号数据的机器学习部分，要求尝试使用新的算法建立机器学习的模型。
+- 从百度云下载`ows-raw.txt`数据
+- 参考`06.data_cleaning_Tweets.ipynb`内容
+    - 采用分段读取的策略对数据进行处理
+    - 提取其转发网络
+- 将notebook download as html，压缩为zip文件提交到issue里。
 
 # 第三次作业
 - 根据04.PythonCrawler_beautifulsoup.ipynb中的相关代码抓取top250豆瓣电影的名称、URL、得分、评价数。
