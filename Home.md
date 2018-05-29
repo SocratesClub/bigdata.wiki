@@ -75,6 +75,9 @@ Get the [Data](https://github.com/computational-class/asoiaf)
 * 作业2：
 使用https://github.com/victorneo/Twitter-Sentimental-Analysis 所提供的推特数据进行情感分析，可以使用其代码 https://github.com/victorneo/Twitter-Sentimental-Analysis/blob/master/classification.py
 
+# 第六次作业（机器学习部分）
+- 练习机器学习部分代码（不做强制要求）
+- 采用cross validation的方法对泰坦尼克号数据中的算法、超级参数、变量进行选择，并对测试集数据进行预测。
 
 # 第五次作业
 
