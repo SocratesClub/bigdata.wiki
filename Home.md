@@ -29,6 +29,18 @@ Welcome to the bigdata wiki!
     - 构建评论网络（可选）
         - 对评论网络进行描述和分析
 
+## 加分项 （满分五分）
+
+提交个人网站URL, 优化个人网站，可以选择使用mobirise软件，也可以使用其他工具，比如https://html5up.net/，或者Hugo， Jekyll等。不建议使用wordpress。
+
+### 使用mobirise软件建立自己的个人页面
+
+1. 下载mobirise软件，拖拽生成个人页面的html文件。
+2. 比如你的github账号是name， 建立一个github的repo，名为name.github.io。
+3. 把生成的html文件放到github的name.github.io文件夹下，即可以公开访问。
+
+
+
 ## 个人可选加分项目 (Final Group Project For Individuals）
 
 自己抓取其他数据或者使用二手数据进行相应的数据分析。比如：
