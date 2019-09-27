@@ -6,8 +6,8 @@ Welcome to the bigdata wiki!
 ***
 ***
 
-# 个人大作业（Final Group Project）
-- Deadline: 2018年7月15日 23：59:59 (每迟交一天，降低百分之十的分数)
+# 个人大作业（Final Individual Project）
+- Deadline: 大年夜 23：59:59 (每迟交一天，降低百分之十的分数)
 - 不分组：一个人一组。
 - 要求在notebook中完成，包括文字的介绍和数据分析的代码。格式如下：
     - 项目题目
