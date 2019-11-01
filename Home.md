@@ -45,7 +45,7 @@ Welcome to the bigdata wiki!
 
 自己抓取其他数据或者使用二手数据进行相应的数据分析。
 
-# 第九次作业
+# 第十一次作业
 
 - 下载www数据
     - WWW Data download http://www3.nd.edu/~networks/resources.htm World-Wide-Web: [README] [DATA] Réka Albert, Hawoong Jeong and Albert-László Barabási: Diameter of the World Wide Web Nature 401, 130 (1999) [ PDF ]
@@ -56,28 +56,34 @@ Welcome to the bigdata wiki!
 - 使用BA模型生成节点数为m取值为2，N取值分别为10、100、1000、10000时，绘制平均路径长度d与节点数量的关系
 
 
-# 第八次作业
+# 第十次作业
 - 1. 练习实现UserCF和ItemCF的python代码
 - 2. 使用graphlab对于音乐数据或电影数据构建推荐系统
 
 
 
-# 第七次作业
+# 第九次作业
 - 使用graphlab进行主题模型分析
 
-# 第六次作业
+# 第八次作业
 * 作业1：
 使用另外一种sklearn的分类器来对tweet_negative2进行情感分析
 * 作业2：
 使用https://github.com/victorneo/Twitter-Sentimental-Analysis 所提供的推特数据进行情感分析，可以使用其代码 https://github.com/victorneo/Twitter-Sentimental-Analysis/blob/master/classification.py
 
-# 第六次作业（机器学习部分）
+# 第七次作业（机器学习部分）
 - 练习机器学习部分代码（不做强制要求）
 - 采用cross validation的方法对泰坦尼克号数据中的算法、超级参数、变量进行选择，并对测试集数据进行预测。
 
-# 第五次作业
+# 第六次作业
 
 政府工作报告文本挖掘，分词、词云、时间序列三个部分
+
+
+# 第五次作业
+
+- 将pystats中的代码运行一遍 https://github.com/computational-class/bigdata/tree/gh-pages/pystats/notebooks
+- 将notebook download as html，压缩为zip文件提交到issue里。
 
 
 # 第四次作业
