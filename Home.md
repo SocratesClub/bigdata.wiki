@@ -71,7 +71,11 @@ Welcome to the bigdata wiki!
 * 作业2：
 使用https://github.com/victorneo/Twitter-Sentimental-Analysis 所提供的推特数据进行情感分析，可以使用其代码 https://github.com/victorneo/Twitter-Sentimental-Analysis/blob/master/classification.py
 
-# 第七次作业（机器学习部分）
+# 第七次作业
+
+政府工作报告文本挖掘，分词、词云、时间序列三个部分
+
+# 第六次作业（机器学习部分）
 - 练习机器学习部分代码（不做强制要求）
 - 选择以下四个竞赛数据当中的一个，将训练集分成train和test两部分，使用多个课程讲过的算法对train数据进行训练，并使用test数据对训练的模型进行检验。
 
@@ -80,9 +84,7 @@ Welcome to the bigdata wiki!
 1. 游戏玩家的付费预测 http://www.dcjingsai.com/common/cmpt/%E6%B8%B8%E6%88%8F%E7%8E%A9%E5%AE%B6%E4%BB%98%E8%B4%B9%E9%87%91%E9%A2%9D%E9%A2%84%E6%B5%8B%E5%A4%A7%E8%B5%9B_%E7%AB%9E%E8%B5%9B%E4%BF%A1%E6%81%AF.html
 1. 预测假新闻 https://www.kaggle.com/c/fake-news
 
-# 第六次作业
 
-政府工作报告文本挖掘，分词、词云、时间序列三个部分
 
 
 # 第五次作业
