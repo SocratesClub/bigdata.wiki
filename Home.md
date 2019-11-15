@@ -73,7 +73,12 @@ Welcome to the bigdata wiki!
 
 # 第七次作业（机器学习部分）
 - 练习机器学习部分代码（不做强制要求）
-- 采用cross validation的方法对泰坦尼克号数据中的算法、超级参数、变量进行选择，并对测试集数据进行预测。
+- 选择以下四个竞赛数据当中的一个，将训练集分成train和test两部分，使用多个课程讲过的算法对train数据进行训练，并使用test数据对训练的模型进行检验。
+
+* 房价预测 https://www.kaggle.com/c/house-prices-advanced-regression-techniques/
+* 预测银行用户是否参与定期存款 http://www.dcjingsai.com/common/cmpt/ANZ%20Chengdu%20Data%20Science%20Competition_%E7%AB%9E%E8%B5%9B%E4%BF%A1%E6%81%AF.html?lang=en_US
+* 游戏玩家的付费预测 http://www.dcjingsai.com/common/cmpt/%E6%B8%B8%E6%88%8F%E7%8E%A9%E5%AE%B6%E4%BB%98%E8%B4%B9%E9%87%91%E9%A2%9D%E9%A2%84%E6%B5%8B%E5%A4%A7%E8%B5%9B_%E7%AB%9E%E8%B5%9B%E4%BF%A1%E6%81%AF.html
+* 预测假新闻 https://www.kaggle.com/c/fake-news
 
 # 第六次作业
 
